@@ -1,11 +1,11 @@
 Strategy Issues:
 
 * Card play choices 
-* Attacking or defending 
-* Attacking – from how many regions/groups 
-* Opponent force choice likelihood 
-* Hold in reserve - truce card 
-* Do I want to play first or second? 
+  * Attacking or defending 
+  * Attacking – from how many regions/groups 
+  * Opponent force choice likelihood 
+  * Hold in reserve - truce card 
+  * Do I want to play first or second? 
 
 Design Choices 
 
